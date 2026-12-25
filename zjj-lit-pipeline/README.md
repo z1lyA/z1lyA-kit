@@ -1,6 +1,6 @@
 # zjj-lit-pipeline · 文献批处理流水线
 
-学术研究流水线的**第 ② 环（面向 AI / 脚本）**，承接 [`zjj-paper-guide`](../zjj-paper-guide/) 的探索结果，服务下游 [`zjj-academic-writing`](../zjj-academic-writing/)。
+面向 AI 与脚本的文献批处理流水线，承接 [`zjj-paper-guide`](../zjj-paper-guide/) 的探索结果，为 [`zjj-academic-writing`](../zjj-academic-writing/) 提供可检索的本地文献库。
 
 把学术文献的「检索 → 下载 PDF → 抽文字（含双栏重排与扫描件 OCR）→ 结构化阅读笔记 → 机读索引」固化成可重复的磁盘资产，让后续写作会话**只读笔记与索引，不重读 PDF**。
 

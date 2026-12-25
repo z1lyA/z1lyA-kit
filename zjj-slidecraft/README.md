@@ -18,9 +18,7 @@ zjj-slidecraft/
 ├── SKILL.md                  # Agent 触发说明与完整排版规范
 ├── scripts/
 │   └── slidecraft_base.py    # 可复用 python-pptx 组件库 + audit_pptx() 自动审计器
-├── README.md
-├── LICENSE
-└── .gitignore
+└── README.md
 ```
 
 ## 安装与使用
