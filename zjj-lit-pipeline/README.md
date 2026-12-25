@@ -1,11 +1,13 @@
-# lit-pipeline · 文献流水线
+# zjj-lit-pipeline · 文献批处理流水线
+
+学术研究流水线的**第 ② 环（面向 AI / 脚本）**，承接 [`zjj-paper-guide`](../zjj-paper-guide/) 的探索结果，服务下游 [`zjj-academic-writing`](../zjj-academic-writing/)。
 
 把学术文献的「检索 → 下载 PDF → 抽文字（含双栏重排与扫描件 OCR）→ 结构化阅读笔记 → 机读索引」固化成可重复的磁盘资产，让后续写作会话**只读笔记与索引，不重读 PDF**。
 
 ## 目录结构
 
 ```text
-lit-pipeline/
+zjj-lit-pipeline/
 ├── README.md
 ├── SKILL.md                  # 技能主指令（铁律、目录约定、检索/下载/回看契约）
 ├── scripts/
@@ -34,4 +36,4 @@ lit-pipeline/
 
 ## 安装
 
-把本文件夹复制到你的 Agent 的 skills 目录即可（如 `~/.agents/skills/lit-pipeline/` 或 `~/.workbuddy/skills/lit-pipeline/`）。
+把本文件夹复制到你的 Agent 的 skills 目录即可（如 `~/.agents/skills/zjj-lit-pipeline/` 或 `~/.workbuddy/skills/zjj-lit-pipeline/`）。

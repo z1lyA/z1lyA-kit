@@ -1,4 +1,4 @@
-# quick-learn · 快速学习引导
+# zjj-quick-learn · 快速学习引导
 
 提供 6 种场景化学习方法，按需引导你从「不知道怎么学」到「真学会」：
 
@@ -16,4 +16,4 @@
 
 ## 安装
 
-把本文件夹复制到你的 Agent 的 skills 目录即可（WorkBuddy 为 `~/.workbuddy/skills/quick-learn/`）。无外部依赖。
+把本文件夹复制到你的 Agent 的 skills 目录即可（如 `~/.agents/skills/zjj-quick-learn/` 或 `~/.workbuddy/skills/zjj-quick-learn/`）。无外部依赖。

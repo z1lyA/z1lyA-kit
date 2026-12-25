@@ -1,4 +1,4 @@
-# project-distill · 项目炼化
+# zjj-project-distill · 项目炼化
 
 把一个做过的代码项目，自动炼化为三份可反复复习的文档：**环境配置.md / 项目复盘.md / 面试导论.md**。本质是让 LLM 当「读书笔记员」，把原本要手记的东西结构化存好，便于复盘、面试准备与类似项目复用。
 
@@ -14,7 +14,7 @@
 
 ## 安装
 
-把本文件夹复制到你的 Agent 的 skills 目录即可（WorkBuddy 为 `~/.workbuddy/skills/project-distill/`）。
+把本文件夹复制到你的 Agent 的 skills 目录即可（如 `~/.agents/skills/zjj-project-distill/` 或 `~/.workbuddy/skills/zjj-project-distill/`）。
 
 ## 说明
 

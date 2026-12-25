@@ -1,11 +1,11 @@
 ---
-name: quick-learn
+name: zjj-quick-learn
 description: "快速学习引导技能。当用户想要学习新技能/新主题、制定学习计划、检验学习效果、快速复习、筛选学习资源、或用费曼法深度理解时触发。关键词：学习路线、学习计划、怎么学XX、帮我学、学习模板、费曼学习法、速查表、学习资源推荐、测试我、搭建学习阶梯。"
 agent_created: true
 version: 0.1.0
 ---
 
-# quick-learn（快速学习引导）
+# zjj-quick-learn（快速学习引导）
 
 ## 概述
 
